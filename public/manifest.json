@@ -1,0 +1,11 @@
+{
+  "name": "Church Road",
+  "short_name": "Church Road",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1f2a20",
+  "theme_color": "#1f2a20",
+  "icons": [
+    { "src": "/icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
